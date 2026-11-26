@@ -1,0 +1,29 @@
+{
+  "name": "securemcp-starter",
+  "version": "1.0.0",
+  "description": "Secure-by-default starter for remote MCP servers: Bun + TypeScript, Streamable HTTP, bearer auth, zod validation, rate limiting, safe logging.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "module": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "token:new": "bun run scripts/new-token.ts",
+    "smoke": "bun run scripts/smoke.ts"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/bun": "latest",
+    "typescript": "^5.9.0"
+  }
+}
